@@ -14,10 +14,10 @@ const stores = [
     tag: 'Most locations',
   },
   {
-    name: 'Iceland',
+    name: 'Ireland',
     icon: '❄️',
     locations: 'NI & Republic of Ireland',
-    desc: 'Available in Iceland stores across Northern Ireland and the Republic of Ireland — all four flavours.',
+    desc: 'Available in Ireland stores across Northern Ireland and the Republic of Ireland — all four flavours.',
     tag: '30+ stores',
   },
   {
